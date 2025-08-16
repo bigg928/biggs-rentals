@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Big G’s Rentals | Yuma AZ</title>
+  <meta name="description" content="Waterslides, obstacle courses, mechanical bull, coolers, cotton candy & snow cone rentals in Yuma, Foothills, Somerton, and San Luis, AZ. Call 928-248-6720." />
+  <style>
+    :root { --bg:#0b1220; --card:#111a2b; --accent:#23b5ff; --text:#e8eef7; --muted:#a7b3c5; --ring:rgba(35,181,255,.35); }
+    * { box-sizing:border-box; } body { margin:0; font-family: system-ui, sans-serif; background: var(--bg); color:var(--text); }
+    .wrap { max-width:1100px; margin:0 auto; padding:24px; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding: 6px 0; }
+    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text); }
+    .logo { width:46px; height:46px; display:grid; place-items:center; border-radius:12px; background:linear-gradient(135deg,var(--accent),#9be7ff); color:#0b1220; font-weight:800; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-weight:600; } nav a:hover { color:var(--text); }
+    .hero { display:grid; grid-template-columns:1.2fr 1fr; gap:26px; align-items:center; padding: 30px 0 20px; }
+    .hero .media { border-radius:18px; aspect-ratio:16/10; background:url('images/unit1.jpg') center/cover no-repeat; border:1px solid rgba(255,255,255,.08); }
+    h2 { font-size:clamp(22px,2.6vw,30px); margin:10px 0 12px; }
+    .services { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00)); border:1px solid rgba(255,255,255,.06); border-radius:18px; padding:18px; }
+    .gallery { display:grid; grid-template-columns: repeat(3,1fr); gap:10px; }
+    .gallery .g { aspect-ratio:4/3; border-radius:14px; border:1px solid rgba(255,255,255,.06); overflow:hidden; }
+    .g img { width:100%; height:100%; object-fit:cover; display:block; }
+    .contact { display:grid; grid-template-columns:1.2fr 1fr; gap:18px; align-items:start; }
+    .btn { appearance:none; border:0; padding:14px 18px; border-radius:14px; font-weight:700; cursor:pointer; text-decoration:none; }
+    .btn.primary { background:var(--accent); color:#07273a; box-shadow:0 10px 30px -10px var(--ring); }
+    input,textarea { width:100%; padding:12px 14px; border-radius:12px; border:1px solid #2a3d5d; background:#0d1a2b; color:var(--text); }
+    label { font-size:14px; color:var(--muted); } footer { color:var(--muted); padding:26px 0 40px; text-align:center; }
+    @media (max-width:900px) { .hero,.contact { grid-template-columns:1fr; } .services { grid-template-columns:repeat(2,1fr); } .gallery { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:560px) { nav { display:none; } .services { grid-template-columns:1fr; } .gallery { grid-template-columns:repeat(1,1fr); } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top">
+        <div class="logo">BG</div>
+        <div><strong>Big G’s Rentals</strong><br><small>Yuma • Foothills • Somerton • San Luis</small></div>
+      </a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#gallery">Photos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Party & Event Rentals in Yuma, AZ</h1>
+        <p>Waterslides, obstacle courses, a mechanical bull, coolers, cotton candy & snow cone machines. On-time delivery. Clean & safe setups.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="tel:19282486720">Call 928-248-6720</a>
+          <a class="btn" style="border:1px solid #263651;color:var(--text)" href="#contact">Get a Quote</a>
+        </div>
+      </div>
+      <div class="media"></div>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <div class="services">
+        <div class="service"><h3>Waterslides</h3><p>18ft with detachable pool available.</p></div>
+        <div class="service"><h3>Obstacle Courses</h3><p>Great for birthdays and school events.</p></div>
+        <div class="service"><h3>Mechanical Bull</h3><p>Showpiece attraction with operator.</p></div>
+        <div class="service"><h3>Coolers & Evap Coolers</h3><p>Beat the heat at your event.</p></div>
+        <div class="service"><h3>Cotton Candy</h3><p>Classic flavors, easy setup.</p></div>
+        <div class="service"><h3>Snow Cones</h3><p>Syrup flavors on request.</p></div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Photos</h2>
+      <div class="gallery">
+        <div class="g"><img alt="Unit 1" src="images/unit1.jpg"/></div>
+        <div class="g"><img alt="Unit 2" src="images/unit2.jpg"/></div>
+        <div class="g"><img alt="Unit 3" src="images/unit3.jpg"/></div>
+        <div class="g"><img alt="Unit 4" src="images/unit4.jpg"/></div>
+        <div class="g"><img alt="Unit 5" src="images/unit5.jpg"/></div>
+        <div class="g"><img alt="Unit 6" src="images/unit6.jpg"/></div>
+        <div class="g"><img alt="Unit 7" src="images/unit7.jpg"/></div>
+        <div class="g"><img alt="Unit 8" src="images/unit8.jpg"/></div>
+        <div class="g"><img alt="Unit 9" src="images/unit9.jpg"/></div>
+        <div class="g"><img alt="Unit 10" src="images/unit10.jpg"/></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get a Quote & Book</h2>
+      <form class="service" id="booking-form" method="POST" action="https://formspree.io/f/YOUR_FORMSPREE_ID">
+        <label>Name<input name="name" required /></label>
+        <label>Phone<input name="phone" required type="tel" /></label>
+        <label>Email<input name="email" required type="email" /></label>
+        <label>Event Date<input name="event_date" id="event-date" required type="date" /></label>
+        <label>Details<textarea name="details" rows="4"></textarea></label>
+        <button class="btn primary" type="submit">Send Request</button>
+      </form>
+    </section>
+
+    <footer>© <span id="y"></span> Big G’s Rentals — All rights reserved.</footer>
+  </div>
+
+  <script>
+    const bookedDates = [];
+    const dateEl = document.getElementById('event-date');
+    if (dateEl) {
+      const today = new Date();
+      dateEl.min = today.toISOString().slice(0,10);
+      dateEl.addEventListener('change', () => {
+        if (bookedDates.includes(dateEl.value)) {
+          dateEl.setCustomValidity('That date is booked.');
+          dateEl.reportValidity();
+        } else {
+          dateEl.setCustomValidity('');
+        }
+      });
+    }
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
